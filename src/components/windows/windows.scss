@@ -1,0 +1,55 @@
+.window {
+
+
+    background-color: #060606;
+    border-radius: 0.75rem;
+    overflow: hidden;
+    height: 100%;
+
+
+    color: rgb(168, 168, 168);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 500;
+
+    .nav {
+
+        padding-inline: 0.75rem;
+        padding-block: 0.5rem;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+
+        display: flex;
+
+        gap: 1.5rem;
+        align-items: center;
+
+        .dots {
+            display: flex;
+            gap: 0.25rem;
+        }
+        .dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            &.red { background: #ff5f56; cursor: default;}
+            &.yellow { background: #ffbd2e; }
+            &.green { background: #27c93f; }
+        }
+    }
+
+    .main-content {
+    height: calc(100% - 41px); /* 41px = nav ki height */
+    overflow-y: auto;
+
+    /* Custom scrollbar — macOS jaisa */
+    &::-webkit-scrollbar {
+        width: 6px;
+    }
+    &::-webkit-scrollbar-track {
+        background: transparent;
+    }
+    &::-webkit-scrollbar-thumb {
+        background: rgba(255, 255, 255, 0.2);
+        border-radius: 10px;
+    }
+}
+}

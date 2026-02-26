@@ -1,0 +1,21 @@
+.cli-window {
+  height: 100%;
+  background-color: #0d0d0d;
+
+  // JetBrains Mono font import
+  @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap');
+
+  div {
+    height: 100%;
+  }
+
+  // Terminal scrollbar
+  * {
+    &::-webkit-scrollbar { width: 4px; }
+    &::-webkit-scrollbar-track { background: transparent; }
+    &::-webkit-scrollbar-thumb {
+      background: #00ff0044;
+      border-radius: 10px;
+    }
+  }
+}

@@ -1,0 +1,137 @@
+.dock {
+    position: fixed;
+    bottom: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: flex;
+    align-items: flex-end;
+    gap: 8px;
+
+    padding: 10px 16px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 20px;
+    box-shadow:
+        0 8px 32px rgba(0, 0, 0, 0.3),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3);
+
+    .icon {
+        width: 52px;
+        height: 52px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        border-radius: 12px;
+        cursor: pointer;
+        transition: transform 0.2s ease, margin 0.2s ease;
+        transform-origin: bottom center;
+        position: relative;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            border-radius: 12px;
+        }
+
+        &::after {
+            content: attr(data-label);
+            position: absolute;
+            top: -32px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(0, 0, 0, 0.75);
+            color: white;
+            font-size: 11px;
+            padding: 3px 8px;
+            border-radius: 6px;
+            white-space: nowrap;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.15s ease;
+        }
+
+        &:hover {
+            transform: scale(1.4) translateY(-8px);
+            margin: 0 6px;
+
+            &::after {
+                opacity: 1;
+            }
+        }
+
+        &:hover+.icon {
+            transform: scale(1.2) translateY(-4px);
+            margin: 0 3px;
+        }
+
+        // ✅ Har icon ka apna color aur background
+        &.github {
+            background: #24292e;
+
+            img {
+                filter: invert(1);
+            }
+        }
+
+        &.note {
+            background: #fff176;
+
+            img {
+                filter: invert(0) brightness(0);
+            }
+        }
+
+        &.pdf {
+            background: #f44336;
+
+            img {
+                filter: invert(1);
+            }
+        }
+
+        &.calender {
+            background: #ffffff;
+
+            img {
+                filter: invert(0) brightness(0.1);
+            }
+        }
+
+        &.spotify {
+            background: #1DB954;
+
+            img {
+                filter: invert(1);
+            }
+        }
+
+        &.mails {
+            background: #1a73e8;
+
+            img {
+                filter: invert(1);
+            }
+        }
+
+        &.link {
+            background: #9c27b0;
+
+            img {
+                filter: invert(1);
+            }
+        }
+
+        &.cli {
+            background: #1a1a1a;
+
+            img {
+                filter: invert(1);
+            }
+        }
+    }
+}
