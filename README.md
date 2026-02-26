@@ -9,7 +9,7 @@
 
 **A sleek, macOS-inspired portfolio featuring a fully functional terminal interface**
 
-[Live Demo](#) • [Report Bug](#) • [Request Feature](#)
+[Live Demo](https://mac-os-portfolio1-blond.vercel.app/) • [Report Bug](#) • [Request Feature](#)
 
 </div>
 
